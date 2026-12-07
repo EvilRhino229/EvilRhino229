@@ -2,7 +2,7 @@
 - 👀 I’m interested in developing full-stack Ruby on Rails apps
 - 🌱 I’m currently learning Django and VueJS
 - 💞️ I’m looking to collaborate on any Rails- or Postgres-based applications you need help developing
-- 📫 How to reach me: My portfolio app at [https://tim-kepple-portfolio-app.herokuapp.com/](https://portfolio-app-7kxo.onrender.com/) provides helpful links and contact information
+- 📫 How to reach me: My portfolio app at https://portfolio-app-7kxo.onrender.com/ provides helpful links and contact information
 
 <!---
 EvilRhino229/EvilRhino229 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
